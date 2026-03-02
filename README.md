@@ -61,3 +61,4 @@ If the machine you're attempting privesc on cannot reach GitHub to download the 
 
 ## Branch1 Additional Section 1
 ## Branch1 Additional Section 2
+## Branch1 Additional Section 3
